@@ -75,7 +75,7 @@ npm run 01 -- --fail      # pretend the app failed (exit code 2)
 | --- | --- |
 | `npm run dev` | Runs `src/index.ts` and re-runs it every time you save. Good for experiments. |
 | `npm run build` | Compiles TypeScript from `src/` into JavaScript in `dist/`. See [Known problems](#known-problems-and-things-to-fix): it may fail today. |
-| `npm test` | Does nothing useful. No tests exist yet. |
+| `npm test` | Runs `src/test.ts`, a scratch file for practising TypeScript types and `reduce`. It is not a real test suite. |
 
 ### Why can we run `.ts` files directly?
 

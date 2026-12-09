@@ -42,7 +42,7 @@ npm run build  # tsc, compiles src/ to dist/
 
 - Files are run directly with `tsx` (no build step needed to try an example).
 - Each new lesson file gets its own numbered script in `package.json` (`"05": "tsx src/05-....ts"`).
-- There is no test runner or linter configured; `npm test` is a placeholder that fails.
+- There is no test runner or linter configured; `npm test` just runs the scratch file `src/test.ts`.
 
 ## Structure and conventions
 
