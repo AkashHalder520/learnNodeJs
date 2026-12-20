@@ -5,7 +5,7 @@ type Product = {
   price: number;
   specialPrice?: number; // optional field
 };
-const cart: Product[] = [
+const cart: Product[] = [ //Array<Product>
   { sku: "VTX-01", name: "Vertuo Next", price: 2500000, specialPrice: 1999000 },
   { sku: "CAP-10", name: "Ispirazione Roma", price: 85000 },
   { sku: "ACC-05", name: "Aeroccino", price: 1200000, specialPrice: 0 },
@@ -40,3 +40,43 @@ const totalPricing = cart.reduce((total , product) =>{
 return totalPricing;
 } 
 console.log (cartTotal(cart));
+
+//generics
+
+const employees = [
+  {
+    id: 1,
+    name: "Akash",
+    age: 26,
+    isDeveloper: true
+  },
+  {
+    id: 2,
+    name: "Rahul",
+    age: 25,
+    isDeveloper: false
+  },
+  {
+    id: 3,
+    name: "Sourav",
+    age: 28,
+    isDeveloper: true
+  }
+];
+
+
+function getfirstEmployee<T>(employees: T[]): T {
+  return employees[0];
+}
+
+const firstEmployee = getfirstEmployee(employees);
+console.log(firstEmployee);
+
+const demoArray = [1, 2, 3, 4, "string", true, false, { name: "Akash" }];
+
+function getLength<T>(array: T[]): number {
+  return array.length;
+}
+
+const lengthOfDemoArray = getLength(demoArray);
+console.log(lengthOfDemoArray);
